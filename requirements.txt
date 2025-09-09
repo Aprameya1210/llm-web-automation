@@ -1,0 +1,23 @@
+# Web server & testing framework
+fastapi
+uvicorn
+pydantic
+httpx
+
+# Asynchronous programming
+aiolimiter
+tenacity
+
+# LLM and AI integration
+langchain-google-genai
+langchain-core
+
+# Browser automation
+browser-use
+
+# Environment variables
+python-dotenv
+
+# Testing
+pytest
+pytest-asyncio

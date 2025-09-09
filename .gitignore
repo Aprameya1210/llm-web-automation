@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.eggs/
+dist/
+build/
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Logs, artifacts
+logs/
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Environment
+.env
+
+# IDE/editor
+.vscode/
+.idea/
